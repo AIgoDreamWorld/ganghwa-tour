@@ -1,0 +1,274 @@
+<html class="dark"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;700&amp;family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-tertiary": "#31302e",
+            "inverse-surface": "#e4e2e4",
+            "secondary-container": "#3a4666",
+            "on-tertiary-fixed": "#1c1c1a",
+            "surface-container-low": "#1b1b1d",
+            "error-container": "#93000a",
+            "surface-container": "#1f1f21",
+            "on-tertiary-fixed-variant": "#474744",
+            "on-tertiary-container": "#a7a5a1",
+            "on-error": "#690005",
+            "tertiary": "#c8c6c2",
+            "surface-tint": "#e9c176",
+            "outline": "#8f9098",
+            "tertiary-fixed": "#e5e2de",
+            "on-primary-fixed": "#261900",
+            "outline-variant": "#45464e",
+            "primary-fixed-dim": "#e9c176",
+            "inverse-on-surface": "#303032",
+            "secondary": "#bac6ec",
+            "on-surface-variant": "#c6c6ce",
+            "on-secondary": "#23304e",
+            "secondary-fixed": "#dae2ff",
+            "primary-fixed": "#ffdea5",
+            "surface-container-high": "#2a2a2c",
+            "error": "#ffb4ab",
+            "surface-container-lowest": "#0e0e10",
+            "background": "#131315",
+            "on-secondary-fixed-variant": "#3a4666",
+            "on-primary-container": "#c5a059",
+            "surface": "#131315",
+            "surface-bright": "#39393b",
+            "on-secondary-container": "#a8b4da",
+            "on-secondary-fixed": "#0d1a38",
+            "surface-dim": "#131315",
+            "on-error-container": "#ffdad6",
+            "on-primary-fixed-variant": "#5d4201",
+            "on-background": "#e4e2e4",
+            "inverse-primary": "#775a19",
+            "secondary-fixed-dim": "#bac6ec",
+            "surface-container-highest": "#353437",
+            "on-primary": "#412d00",
+            "tertiary-container": "#3b3b38",
+            "surface-variant": "#353437",
+            "primary-container": "#4e3700",
+            "on-surface": "#e4e2e4",
+            "primary": "#e9c176",
+            "tertiary-fixed-dim": "#c8c6c2"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          "fontFamily": {
+            "headline": ["Noto Serif KR", "serif"],
+            "body": ["Manrope", "sans-serif"],
+            "label": ["Manrope", "sans-serif"]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    body {
+      background-color: #131315;
+      font-family: 'Manrope', sans-serif;
+      color: #e4e2e4;
+    }
+    .hero-gradient {
+      background: linear-gradient(to bottom, rgba(19,19,21,0) 0%, rgba(19,19,21,1) 95%);
+    }
+    .custom-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .custom-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="antialiased">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#131315]/70 backdrop-blur-md flex justify-between items-center px-6 py-4 w-full shadow-[0_32px_32px_rgba(197,160,89,0.06)]">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-[#e9c176] hover:opacity-80 transition-opacity active:scale-95 duration-200 ease-in-out cursor-pointer" data-icon="arrow_back">arrow_back</span>
+<h1 class="text-2xl font-serif font-bold text-[#e9c176] tracking-widest font-serif font-bold tracking-tight">GANGHWA</h1>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-[#bac6ec] hover:opacity-80 transition-opacity active:scale-95 duration-200 ease-in-out cursor-pointer" data-icon="search">search</span>
+<span class="material-symbols-outlined text-[#bac6ec] hover:opacity-80 transition-opacity active:scale-95 duration-200 ease-in-out cursor-pointer" data-icon="share">share</span>
+</div>
+</header>
+<main class="pb-32">
+<!-- Hero Section -->
+<section class="relative h-[751px] w-full overflow-hidden">
+<img alt="Goryeo Palace Site" class="absolute inset-0 w-full h-full object-cover" data-alt="Cinematic low angle shot of traditional Korean palace architecture at dawn, with misty mountains in the background and soft morning light hitting royal roof tiles." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDErTT53Xl0vFeJy1LKxu06skfPdapTJ1msPU104Yjd7Zf2sHbe0_iuDkwuty3uTRLAN_Ib_V1GNUCfD_V7WwqO5AD3e-xxmNCOe2JPhIVQmhiIlgj9yChbvjERnsxZ6g3JieobiCBiaVhj5qQ8tnlsd1exEp6z5Sq5v7c3QRdPfgWMaOPK7rFipqlol2mvX3JmiNhSG8fSgr1QiKGnA-2o_I8nYtMkdWz-OW4XJqri3SKPWXsdXrW6S3p0_63RTeCuNxZURwphnxeM"/>
+<div class="absolute inset-0 hero-gradient"></div>
+<div class="absolute bottom-12 left-0 w-full px-8">
+<span class="text-primary tracking-[0.2em] text-xs font-bold uppercase mb-4 block">Historical Heritage</span>
+<h2 class="font-headline text-5xl md:text-7xl font-bold text-on-background mb-2">고려궁지</h2>
+<p class="font-body text-xl md:text-2xl text-secondary tracking-widest opacity-80 uppercase">Goryeo Palace Site</p>
+</div>
+</section>
+<!-- Content Canvas -->
+<div class="px-8 -mt-8 relative z-10 space-y-12">
+<!-- Sub-Info Row -->
+<div class="flex flex-wrap items-center gap-8 py-6 border-y border-outline-variant/10">
+<div class="flex flex-col gap-1">
+<span class="text-[10px] text-secondary tracking-widest uppercase">Category</span>
+<span class="text-sm font-bold text-on-surface">역사/유적</span>
+</div>
+<div class="flex flex-col gap-1">
+<span class="text-[10px] text-secondary tracking-widest uppercase">Walk Time</span>
+<span class="text-sm font-bold text-on-surface">약 40분</span>
+</div>
+<div class="flex flex-col gap-1">
+<span class="text-[10px] text-secondary tracking-widest uppercase">Status</span>
+<div class="flex items-center gap-2">
+<span class="w-1.5 h-1.5 rounded-full bg-primary shadow-[0_0_8px_#e9c176]"></span>
+<span class="text-sm font-bold text-on-surface">관람 중</span>
+</div>
+</div>
+</div>
+<!-- Story Section (Editorial Authority) -->
+<section class="max-w-3xl">
+<h3 class="font-headline text-3xl text-primary-fixed-dim mb-8">대몽항쟁의 결기가 서린 곳</h3>
+<div class="font-body text-on-surface-variant leading-relaxed space-y-6 text-lg">
+<p>고려가 몽골의 침략에 맞서 강화도로 수도를 옮겼던 39년간의 역사가 고스란히 담긴 장소입니다. 1232년부터 1270년까지 고려의 임시 궁궐로 사용되었으며, 험난했던 대몽항쟁의 상징적인 중심지였습니다.</p>
+<p>비록 당시의 화려한 궁궐 건물들은 소실되었으나, 조선 시대에 들어와 강화유수부 동헌과 이방청 등이 세워지며 행정의 중심지로 기능했습니다. 오늘날 이곳은 역사의 층위가 겹겹이 쌓인 고요한 산책로가 되어 방문객들을 맞이하고 있습니다.</p>
+</div>
+</section>
+<!-- Official Details Section (Silk Paper Surfaces) -->
+<section class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<div class="bg-tertiary-fixed p-8 rounded-lg flex flex-col gap-6 shadow-sm border border-outline-variant/5">
+<div class="space-y-4">
+<div class="flex justify-between items-start border-b border-on-tertiary-container/10 pb-4">
+<span class="text-[11px] font-bold text-on-tertiary-fixed-variant uppercase tracking-widest">관람시간</span>
+<span class="text-sm font-bold text-on-tertiary">09:00 - 18:00 (연중 무휴)</span>
+</div>
+<div class="flex justify-between items-start border-b border-on-tertiary-container/10 pb-4">
+<span class="text-[11px] font-bold text-on-tertiary-fixed-variant uppercase tracking-widest">입장료</span>
+<div class="text-right">
+<span class="text-sm font-bold text-on-tertiary block">무료</span>
+<span class="text-[10px] text-on-tertiary-fixed-variant">Free Admission</span>
+</div>
+</div>
+<div class="flex justify-between items-start pt-2">
+<span class="text-[11px] font-bold text-on-tertiary-fixed-variant uppercase tracking-widest">주소</span>
+<span class="text-sm font-bold text-on-tertiary text-right max-w-[200px]">인천광역시 강화군 강화읍 강화대로 394</span>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-low p-8 rounded-lg flex flex-col gap-6 border border-outline-variant/10">
+<div class="space-y-4">
+<div class="flex items-center gap-4 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary" data-icon="local_parking">local_parking</span>
+<div>
+<p class="text-xs uppercase tracking-tighter opacity-60">Parking</p>
+<p class="text-sm font-medium">인근 공영주차장 이용 가능</p>
+</div>
+</div>
+<div class="flex items-center gap-4 text-on-surface-variant">
+<span class="material-symbols-outlined text-error" data-icon="pet_supplies">pet_supplies</span>
+<div>
+<p class="text-xs uppercase tracking-tighter opacity-60">Pets</p>
+<p class="text-sm font-medium">반려동물 동반 금지</p>
+</div>
+</div>
+<div class="flex items-center gap-4 text-on-surface-variant">
+<span class="material-symbols-outlined text-secondary" data-icon="info">info</span>
+<div>
+<p class="text-xs uppercase tracking-tighter opacity-60">Notice</p>
+<p class="text-sm font-medium">문화재 보호를 위한 취식 금지</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Related Places (Horizontal Scrolling) -->
+<section>
+<div class="flex justify-between items-end mb-8">
+<h4 class="font-headline text-2xl text-on-surface">주변 탐방로</h4>
+<span class="text-xs text-secondary tracking-widest uppercase cursor-pointer hover:text-primary transition-colors">View All</span>
+</div>
+<div class="flex gap-6 overflow-x-auto custom-scrollbar pb-8 -mx-8 px-8">
+<!-- Card 1 -->
+<div class="min-w-[280px] group cursor-pointer">
+<div class="relative h-48 mb-4 overflow-hidden rounded-xl">
+<img alt="강화산성" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Wide shot of an ancient stone fortress wall winding over a grassy hill under a dramatic sunset sky with deep oranges and purples." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAavRdl_uegNBqnEvgwoeBZHkrjuEAjlJ_YSGnMUBEgeIO89Oo1tny9aFVV1GvNfL5sy-uNL3vCKyItVMvGk8czRFKrjfYViYOxv4iv_QkvnhOcbp_lbOPYevWVDGoI942Y_KfawmMsChT8rxcmid1NM0X0dm3Jp11SGFOwQqn5OpOmmFmN80PmxXWY85Ke8qHewav7cnOr73pHZDJVZK_1l0o8Lwbm22d7JjRKQ-8AgirSceq9DCajv5y_aDqsgXpwNJOHgn4Xpsvf"/>
+<div class="absolute inset-0 bg-black/20 backdrop-blur-[2px]"></div>
+<div class="absolute bottom-4 left-4">
+<span class="bg-primary/90 text-on-primary px-2 py-0.5 text-[10px] font-bold rounded-sm uppercase tracking-wider mb-2 inline-block">Historical</span>
+<p class="font-headline text-xl text-white">강화산성</p>
+</div>
+</div>
+<p class="text-xs text-on-surface-variant line-clamp-2 leading-relaxed">고려 시대 도성을 방어하기 위해 쌓은 산성으로, 성벽을 따라 걷는 경관이 일품입니다.</p>
+</div>
+<!-- Card 2 -->
+<div class="min-w-[280px] group cursor-pointer">
+<div class="relative h-48 mb-4 overflow-hidden rounded-xl">
+<img alt="용흥궁" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Exquisite details of traditional Korean palace courtyard with wooden beams, intricate paintings, and stone lanterns in soft natural light." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDEHTS0aGX4IlqwFBh4D5-6bisf7PiR4GOZ1J8znivA6CS9KEnUTYrIR7J0NVbgj64b0pCa-0mUOR0oaw4hP5kuAH7IvYlmxjnPkXtc_p1Ykrs1XIxuQbiNVP442-XtmfDoFFB7c3e1h2kAalDAFIMCEoFy5-GmSZzRbTK6QUkh-QIQW4FOVJ5qbtECydS9oaCsxHbgeMOJFKNkiJSgkaJx6IS-D8mKBW6JuZNnhLrsL1EDSWs2v8Ig_2xKc8hJzx1ZqLalNieqLkzF"/>
+<div class="absolute inset-0 bg-black/20 backdrop-blur-[2px]"></div>
+<div class="absolute bottom-4 left-4">
+<span class="bg-secondary/90 text-on-secondary px-2 py-0.5 text-[10px] font-bold rounded-sm uppercase tracking-wider mb-2 inline-block">Palace</span>
+<p class="font-headline text-xl text-white">용흥궁</p>
+</div>
+</div>
+<p class="text-xs text-on-surface-variant line-clamp-2 leading-relaxed">조선 제25대 철종 임금이 왕위에 오르기 전 살았던 잠저로, 소박하면서도 기품 있는 공간입니다.</p>
+</div>
+<!-- Card 3 -->
+<div class="min-w-[280px] group cursor-pointer">
+<div class="relative h-48 mb-4 overflow-hidden rounded-xl">
+<img alt="Ganghwa Map" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Stylized artistic map of Ganghwa island with topographical features and heritage markers, rendered in a modern minimal aesthetic." data-location="Ganghwa-gun" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCLT_kNj6zY6GuKiSUQJUPjrDw6Bu434w5odpMf8l3UZrNUH08JNxtXEF8FiCu_hOTfxeAFsw8jEeFnSGthehdEPMwdppkHgqaFC2IohGQgdaN2wd2fBxHGMA5FKFJCb5MLULeO3ib6h4Ee_s2BA0C-xCj0YGEVY_uxd1wVU0lx0yVbQmqHg0x6j-gYNmYAWkcLHky1Q2of_xhOy96mvb4l_MylHmlqQLMwnEiI30NZQreAhIONwo4v7tDjtNJUvt1PMXX6tcymddUW"/>
+<div class="absolute inset-0 bg-black/20 backdrop-blur-[2px]"></div>
+<div class="absolute bottom-4 left-4">
+<span class="bg-on-surface/90 text-surface px-2 py-0.5 text-[10px] font-bold rounded-sm uppercase tracking-wider mb-2 inline-block">Map</span>
+<p class="font-headline text-xl text-white">강화 원도심</p>
+</div>
+</div>
+<p class="text-xs text-on-surface-variant line-clamp-2 leading-relaxed">강화읍 곳곳에 숨겨진 골목과 역사적인 명소들을 탐방해보세요.</p>
+</div>
+</div>
+</section>
+</div>
+</main>
+<!-- CTA Button -->
+<div class="fixed bottom-0 left-0 w-full p-6 z-50 bg-gradient-to-t from-background via-background/90 to-transparent">
+<button class="w-full py-4 bg-primary text-on-primary font-bold rounded-sm shadow-[0_32px_32px_rgba(197,160,89,0.2)] flex items-center justify-center gap-3 active:scale-95 transition-transform">
+<span class="material-symbols-outlined" data-icon="near_me">near_me</span>
+<span class="font-label tracking-widest text-sm">구글 지도 길안내</span>
+</button>
+</div>
+<!-- BottomNavBar (Hidden on desktop, shown on mobile) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-2 bg-[#131315]/80 backdrop-blur-xl no-line-separation">
+<div class="flex flex-col items-center justify-center text-[#bac6ec] hover:text-[#e9c176] transition-colors active:scale-90 transition-transform cursor-pointer">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-sans text-[10px] uppercase tracking-[0.05rem]">홈</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#e9c176] font-bold active:scale-90 transition-transform cursor-pointer">
+<span class="material-symbols-outlined" data-icon="history_edu">history_edu</span>
+<span class="font-sans text-[10px] uppercase tracking-[0.05rem]">역사</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#bac6ec] hover:text-[#e9c176] transition-colors active:scale-90 transition-transform cursor-pointer">
+<span class="material-symbols-outlined" data-icon="map">map</span>
+<span class="font-sans text-[10px] uppercase tracking-[0.05rem]">지도</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#bac6ec] hover:text-[#e9c176] transition-colors active:scale-90 transition-transform cursor-pointer">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-sans text-[10px] uppercase tracking-[0.05rem]">마이</span>
+</div>
+</nav>
+</body></html>

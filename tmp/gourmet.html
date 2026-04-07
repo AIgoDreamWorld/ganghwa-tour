@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="ko"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Gourmet &amp; Experience Explorer - Ganghwa</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;700;900&amp;family=Manrope:wght@300;400;600;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-container-lowest": "#0e0e10",
+                      "on-primary-fixed": "#261900",
+                      "inverse-primary": "#775a19",
+                      "secondary-container": "#3a4666",
+                      "primary-container": "#4e3700",
+                      "on-surface-variant": "#c6c6ce",
+                      "primary-fixed": "#ffdea5",
+                      "on-error": "#690005",
+                      "secondary-fixed": "#dae2ff",
+                      "on-error-container": "#ffdad6",
+                      "secondary": "#bac6ec",
+                      "on-primary-fixed-variant": "#5d4201",
+                      "secondary-fixed-dim": "#bac6ec",
+                      "inverse-on-surface": "#303032",
+                      "surface-dim": "#131315",
+                      "on-tertiary-container": "#a7a5a1",
+                      "on-tertiary": "#31302e",
+                      "surface-container-highest": "#353437",
+                      "on-background": "#e4e2e4",
+                      "surface-bright": "#39393b",
+                      "on-tertiary-fixed": "#1c1c1a",
+                      "on-secondary": "#23304e",
+                      "on-primary": "#412d00",
+                      "surface-variant": "#353437",
+                      "surface-tint": "#e9c176",
+                      "on-secondary-fixed-variant": "#3a4666",
+                      "on-secondary-fixed": "#0d1a38",
+                      "surface": "#131315",
+                      "on-primary-container": "#c5a059",
+                      "surface-container-low": "#1b1b1d",
+                      "on-surface": "#e4e2e4",
+                      "inverse-surface": "#e4e2e4",
+                      "on-tertiary-fixed-variant": "#474744",
+                      "tertiary-fixed-dim": "#c8c6c2",
+                      "outline": "#8f9098",
+                      "tertiary": "#c8c6c2",
+                      "tertiary-container": "#3b3b38",
+                      "error-container": "#93000a",
+                      "surface-container": "#1f1f21",
+                      "error": "#ffb4ab",
+                      "primary-fixed-dim": "#e9c176",
+                      "on-secondary-container": "#a8b4da",
+                      "outline-variant": "#45464e",
+                      "primary": "#e9c176",
+                      "tertiary-fixed": "#e5e2de",
+                      "surface-container-high": "#2a2a2c",
+                      "background": "#131315"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "fontFamily": {
+                      "headline": ["Noto Serif KR", "serif"],
+                      "body": ["Manrope", "sans-serif"],
+                      "label": ["Manrope", "sans-serif"]
+              }
+            },
+          },
+        }
+      </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .serif-headline { font-family: 'Noto Serif KR', serif; }
+        .manrope-body { font-family: 'Manrope', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background manrope-body">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#131315]/70 backdrop-blur-xl flex flex-col w-full px-6 pt-4 pb-2">
+<div class="flex items-center justify-between">
+<span class="material-symbols-outlined text-[#e9c176]">menu</span>
+<h1 class="text-[#e9c176] font-['Noto_Serif_KR'] font-bold text-2xl tracking-tight">Explorer</h1>
+<span class="material-symbols-outlined text-[#e9c176]">search</span>
+</div>
+<nav class="flex gap-6 mt-4 overflow-x-auto pb-1 no-scrollbar">
+<a class="text-[#e9c176] border-b-2 border-[#e9c176] pb-1 flex-shrink-0 text-sm" href="#">전체</a>
+<a class="text-[#c8c6c2] font-['Manrope'] hover:text-[#e9c176] transition-colors duration-300 flex-shrink-0 text-sm" href="#">향토맛집</a>
+<a class="text-[#c8c6c2] font-['Manrope'] hover:text-[#e9c176] transition-colors duration-300 flex-shrink-0 text-sm" href="#">전통체험</a>
+<a class="text-[#c8c6c2] font-['Manrope'] hover:text-[#e9c176] transition-colors duration-300 flex-shrink-0 text-sm" href="#">숙박</a>
+</nav>
+</header>
+<main class="pt-32 pb-24 px-6 max-w-5xl mx-auto">
+<!-- Header Section -->
+<section class="mb-10">
+<h2 class="serif-headline text-5xl font-bold text-tertiary-fixed tracking-tighter mb-2">
+                강화의 <span class="text-primary">맛</span>과 <span class="text-primary">멋</span>
+</h2>
+<p class="text-secondary opacity-80 text-sm tracking-wide">Elegant Heritage &amp; Gourmet Journey in Ganghwa</p>
+</section>
+<!-- Sub-Header Layer: Search & Filters -->
+<section class="mb-12 space-y-6">
+<div class="relative">
+<input class="w-full bg-surface-container-low border-none border-b border-outline-variant/30 text-tertiary-fixed placeholder:text-outline py-4 pl-0 pr-10 focus:ring-0 focus:border-primary transition-all duration-500 bg-transparent border-b-[1px]" placeholder="검색어를 입력하세요" type="text"/>
+<span class="material-symbols-outlined absolute right-0 top-1/2 -translate-y-1/2 text-primary opacity-60">search</span>
+</div>
+<div class="flex flex-wrap gap-2">
+<span class="px-4 py-1.5 rounded-full bg-tertiary-fixed/10 text-tertiary-fixed text-[11px] font-medium tracking-[0.05rem] uppercase backdrop-blur-sm border border-outline-variant/10">강화인삼</span>
+<span class="px-4 py-1.5 rounded-full bg-tertiary-fixed/10 text-tertiary-fixed text-[11px] font-medium tracking-[0.05rem] uppercase backdrop-blur-sm border border-outline-variant/10">순무김치</span>
+<span class="px-4 py-1.5 rounded-full bg-tertiary-fixed/10 text-tertiary-fixed text-[11px] font-medium tracking-[0.05rem] uppercase backdrop-blur-sm border border-outline-variant/10">도자기마을</span>
+<span class="px-4 py-1.5 rounded-full bg-tertiary-fixed/10 text-tertiary-fixed text-[11px] font-medium tracking-[0.05rem] uppercase backdrop-blur-sm border border-outline-variant/10">갯벌체험</span>
+</div>
+</section>
+<!-- Content Feed: Editorial Grid -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
+<!-- Card 1: Large Featured -->
+<article class="md:col-span-12 lg:col-span-8 bg-surface-container-low group overflow-hidden">
+<div class="relative h-[400px] overflow-hidden">
+<img alt="Ginseng Beef Bone Soup" class="w-full h-full object-cover grayscale-[20%] group-hover:scale-105 transition-transform duration-700" data-alt="Premium close-up of a steaming bowl of traditional Korean ginseng beef bone soup with rich milky broth and fresh medicinal herbs on a dark table" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDLXJcDzAqJDxsaojkqOKRlAPS67fcxPetH0K9xh3jPyoPXuR_MpTcFLgBs-RX0X775Wpnfn7SXGflwXFP-OR4YNTo_d2UoqAnbLFZrv1FmfIWe6_Y_7MHNntmRcl2cAHfd2w-A39SYa32Nz1wX7AjPhT7P16e0rIVTNMzHGq_ftE2T0lzjnbjG3uCfYM3gILgBhgTc7nx1mwB1zO3zXw85efzQC_vXve9m3aLNKssQGK9LGFpKWEghHeTKw6r6ur4u507BCLO8dLJ5"/>
+<div class="absolute top-6 left-6 flex gap-2">
+<span class="bg-primary text-on-primary text-[10px] font-bold px-3 py-1 uppercase tracking-widest">Premium</span>
+</div>
+</div>
+<div class="p-8 flex justify-between items-end">
+<div class="space-y-2">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-primary font-bold text-sm tracking-widest">4.9</span>
+</div>
+<h3 class="serif-headline text-3xl font-bold text-tertiary-fixed">강화 인삼 곰탕</h3>
+<p class="text-secondary text-sm opacity-70">명인이 끓인 깊은 맛의 보양식</p>
+</div>
+<button class="w-12 h-12 flex items-center justify-center bg-surface-container-highest rounded-full hover:bg-primary transition-colors duration-300 group/btn">
+<span class="material-symbols-outlined text-primary group-hover/btn:text-on-primary">location_on</span>
+</button>
+</div>
+</article>
+<!-- Card 2: Medium Vertical -->
+<article class="md:col-span-6 lg:col-span-4 bg-surface-container-high group">
+<div class="relative h-[300px] overflow-hidden">
+<img alt="Turnip Kimchi" class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity duration-500" data-alt="Vibrant purple Korean sliced turnip kimchi in a traditional ceramic bowl with deep red chili seasoning and elegant lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBeKkdMZvuQa0rsuU_mzURoi637G2Rtx85zSLW5h6XkErNyHLy6Zhw83aUUoSoaDta5d11b3466W05q9RLfas-Gogrpyhrh0H1wawox0q3Oq7PkEJWEnBKhIOaPPjyFw17LCAeRQ7hnh0AmVKjsFtwzZxJ4k7Rkv621gGUgTXOegEFodt7B-UfNcnqzjHtrY-QvrhluOe6ivSsGvefVKCZibxPlKydMihCE07Ma3MlPeEyqaTq9dY9cZ5-ZpF4xh_CC74kCkc6Jd0_K"/>
+</div>
+<div class="p-6 space-y-4">
+<h3 class="serif-headline text-2xl font-bold text-tertiary-fixed leading-tight">강화 순무 명가의 집</h3>
+<div class="flex items-center justify-between">
+<span class="text-[10px] text-secondary-fixed-dim uppercase tracking-[0.2em]">Gastronomy</span>
+<span class="material-symbols-outlined text-outline-variant text-lg hover:text-primary cursor-pointer">near_me</span>
+</div>
+</div>
+</article>
+<!-- Card 3: Experience Wide -->
+<article class="md:col-span-6 lg:col-span-12 bg-surface-container-highest flex flex-col md:flex-row overflow-hidden min-h-[320px]">
+<div class="md:w-1/2 relative h-[250px] md:h-auto">
+<img alt="Sochang Weaving" class="w-full h-full object-cover" data-alt="Close up of a traditional wooden weaving loom with intricate white cotton fabric being crafted in a sun-drenched historical studio" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC8AMfMb1Vao3eIiy3QgVFUv5_pRi_qnvzInCYsBWkQ3IyAz994SamnWC7jAsay19CczZnLSMKubsZMDJwOfe-NtzLT4ZJEptGOVFfV9TG30ghOxI4jnnWmI4TfzLdv6HXPq5i8PGNpFGFR2vH1Gwco85HBrywPtY38_ZinW7qwzIt2tQblEaLbYq-O71cVmwmBB2u0HcOLwKD6xjTHTHfXuWfx_u6nvPnTUbE6DOsDkGAbQWRoC5GkLlKttzPai6lRjeHGRLWxWYYK"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background/60 to-transparent"></div>
+</div>
+<div class="md:w-1/2 p-10 flex flex-col justify-center">
+<span class="text-primary text-[11px] font-bold tracking-[0.3em] uppercase mb-4">Culture &amp; Craft</span>
+<h3 class="serif-headline text-3xl font-bold text-tertiary-fixed mb-4">강화 소창체험관</h3>
+<p class="text-secondary opacity-80 text-sm leading-relaxed mb-8">강화의 전통 면직물 '소창'의 숨결을 느끼고 직접 다도와 체험을 즐기는 공간입니다.</p>
+<div class="flex items-center gap-6">
+<button class="bg-primary text-on-primary px-6 py-3 text-xs font-extrabold uppercase tracking-widest rounded-sm shadow-[0_8px_32px_rgba(197,160,89,0.1)] transition-transform active:scale-95">
+                            체험 예약하기
+                        </button>
+<span class="material-symbols-outlined text-primary/40 text-2xl">map</span>
+</div>
+</div>
+</article>
+</div>
+<!-- Spacing for Bottom Nav -->
+<div class="h-12"></div>
+</main>
+<!-- BottomNavBar -->
+<footer class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 py-3 pb-safe bg-[#131315]/80 backdrop-blur-2xl shadow-[0_-8px_32px_rgba(197,160,89,0.06)]">
+<div class="flex flex-col items-center justify-center text-[#e9c176] font-bold hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="font-['Manrope'] text-[10px] uppercase tracking-[0.05rem]">Home</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#bac6ec] opacity-60 hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined mb-1">history_edu</span>
+<span class="font-['Manrope'] text-[10px] uppercase tracking-[0.05rem]">History</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#bac6ec] opacity-60 hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined mb-1">map</span>
+<span class="font-['Manrope'] text-[10px] uppercase tracking-[0.05rem]">Map</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#bac6ec] opacity-60 hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined mb-1">person</span>
+<span class="font-['Manrope'] text-[10px] uppercase tracking-[0.05rem]">My</span>
+</div>
+</footer>
+</body></html>

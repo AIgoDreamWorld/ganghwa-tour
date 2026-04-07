@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme {
+  --font-headline: "Noto Serif KR", serif;
+  --font-body: "Manrope", sans-serif;
+  --font-label: "Manrope", sans-serif;
+  
+  --color-primary: #e9c176;
+  --color-on-primary: #412d00;
+  --color-secondary: #bac6ec;
+  --color-on-secondary: #23304e;
+  --color-tertiary: #c8c6c2;
+  --color-on-tertiary: #31302e;
+  --color-background: #131315;
+  --color-on-background: #e4e2e4;
+  --color-surface: #131315;
+  --color-on-surface: #e4e2e4;
+  --color-surface-container: #1f1f21;
+  --color-surface-container-low: #1b1b1d;
+  --color-surface-container-high: #2a2a2c;
+  --color-surface-container-highest: #353437;
+  --color-outline-variant: #45464e;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-on-background font-body;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-headline;
+  }
+}
+
+@layer components {
+  .glass-panel {
+    @apply bg-background/70 backdrop-blur-xl border border-white/5;
+  }
+  
+  .hanji-texture {
+    background-image: url('https://www.transparenttextures.com/patterns/natural-paper.png');
+  }
+  
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
